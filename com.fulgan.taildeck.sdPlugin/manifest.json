@@ -1,0 +1,77 @@
+{
+	"Name": "Taildeck",
+	"Version": "0.1.0.0",
+	"Author": "Fulgan",
+	"Actions": [
+		{
+			"Name": "Start",
+			"UUID": "com.fulgan.taildeck.start",
+			"Icon": "imgs/actions/start/icon",
+			"Tooltip": "Start the Tailscale connection.",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/start/key",
+					"TitleAlignment": "middle"
+				}
+			]
+		},
+		{
+			"Name": "Stop",
+			"UUID": "com.fulgan.taildeck.stop",
+			"Icon": "imgs/actions/stop/icon",
+			"Tooltip": "Stop the Tailscale connection.",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/stop/key",
+					"TitleAlignment": "middle"
+				}
+			]
+		},
+		{
+			"Name": "Toggle",
+			"UUID": "com.fulgan.taildeck.toggle",
+			"Icon": "imgs/actions/toggle/icon",
+			"Tooltip": "Toggle the Tailscale connection on/off.",
+			"Controllers": [
+				"Keypad"
+			],
+			"DisableAutomaticStates": true,
+			"States": [
+				{
+					"Image": "imgs/actions/toggle/state-off",
+					"TitleAlignment": "middle"
+				},
+				{
+					"Image": "imgs/actions/toggle/state-on",
+					"TitleAlignment": "middle"
+				}
+			]
+		}
+	],
+	"Category": "Taildeck",
+	"CategoryIcon": "imgs/plugin/category-icon",
+	"CodePath": "bin/plugin.js",
+	"Description": "Control your Tailscale VPN connection from your Stream Deck.",
+	"Icon": "imgs/plugin/marketplace",
+	"SDKVersion": 3,
+	"Software": {
+		"MinimumVersion": "7.1"
+	},
+	"OS": [
+		{
+			"Platform": "windows",
+			"MinimumVersion": "10"
+		}
+	],
+	"Nodejs": {
+		"Version": "24",
+		"Debug": "enabled"
+	},
+	"UUID": "com.fulgan.taildeck"
+}
