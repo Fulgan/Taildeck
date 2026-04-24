@@ -71,7 +71,7 @@
 	],
 	"Nodejs": {
 		"Version": "24",
-		"Debug": "enabled"
+		"Debug": "disabled"
 	},
 	"UUID": "com.fulgan.taildeck"
 }
